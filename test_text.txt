@@ -1,0 +1,2 @@
+This is a plain text file, not an ORC file.
+It should be detected as invalid.
